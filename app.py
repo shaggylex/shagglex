@@ -5,11 +5,11 @@ import os
 
 app = Flask(__name__)  # <-- THIS MUST BE FIRST
 
-# In-memory databasezdfveq34111111wt4qq
+# In-memory database
 properties_db = [
      {
         "id": 1,
-        "title": "Luxury"
+        "title": "Luxury",
         "price": "₦750,000,000",
         "location": "Chevron, lekki, lagos.",
         "images": [
