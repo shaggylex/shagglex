@@ -9,7 +9,7 @@ app = Flask(__name__)  # <-- THIS MUST BE FIRST
 properties_db = [
      {
         "id": 1,
-        "title": "Luxury",
+        "title": "Luxury"
         "price": "₦750,000,000",
         "location": "Chevron, lekki, lagos.",
         "images": [
